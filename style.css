@@ -1,0 +1,6 @@
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem; font: 1.0625rem/1.6 "Segoe UI", system-ui, sans-serif; color: light-dark(#2a2521, #e8dccb); background: light-dark(#fffbf0, #1d1612); }
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 1rem; }
+h2 { font-size: 1.2rem; margin: 2rem 0 .5rem; }
+a { color: light-dark(#a8331d, #e6a368); }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid light-dark(#ddd0bd, #4a3b30); }
